@@ -100,3 +100,7 @@ Frontend (przeglądarka danych) **nie jest w tym repo**. Żyje w osobnym, **pryw
 - Cron GitHub Actions bywa opóźniony o kilka minut względem pełnej godziny - to normalne.
 - Parser zależy od struktury `__NEXT_DATA__` źródła; zmiana po stronie otomoto objawi się runami `FAILED`.
 - Baza rośnie wraz ze snapshotami; `prune-snapshot-payloads.js` trzyma rozmiar w ryzach (stub starych payloadów spoza bieżącego snapshotu).
+
+## Licencja
+
+[MIT](LICENSE)
